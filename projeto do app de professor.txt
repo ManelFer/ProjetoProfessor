@@ -1,0 +1,18 @@
+projeto do app de professor
+
+Projeto multiplataforma
+
+Aluno não cria conta somente o professor
+
+
+=== funcionalidades ===
+
+|# Feedbacks |	# Atividades |	# Notificação
+---------------------------------------------
+=> titulo (Meus Alunos)
+|Adicionar alunos|	|Link de cadastro|	|Alunos|
+--------------------------------------------------------
+== Podemos adicionar um menu de nossa marca ==
+-----------------------------------------------
+==> titulo (Aulas)
+|Central de aulas|	|Relatório das Aulas|	|Biblioteca de exercícios|
